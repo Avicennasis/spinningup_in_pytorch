@@ -111,7 +111,7 @@ if __name__ == '__main__':
 
             reward = 0.0
 
-            # observation = (position, velocity, rotation, rotaion speed)
+            # observation = (position, velocity, rotation, rotation speed)
             observation = env.reset()
 
             episode_length = 0

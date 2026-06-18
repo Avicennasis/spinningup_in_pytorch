@@ -98,7 +98,7 @@ def ppo(env_name, actor_critic_func, hidden_sizes,
             value_optim.zero_grad()
             v_loss.backward()
             value_optim.step()
-        logger.store(LossPi=pi_loss, LossV=v_loss, KL=kl)
+        logger.store(LossPi=pi_loss.item(), LossV=v_loss.item(), KL=kl.item())
 
     start_time = time.time()
     obs, rew, done, ep_ret, ep_len = env.reset(), 0, False, 0, 0
